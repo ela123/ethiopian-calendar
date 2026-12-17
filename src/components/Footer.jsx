@@ -1,32 +1,41 @@
-import React from 'react'
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white py-6 pt-12">
-  <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
-    
-    <div className="mb-4 md:mb-0 text-center md:text-left">
-      <h1 className="text-xl font-semibold">የኢትዮጵያ ቀን መቁጠሪያ</h1>
-      <p className="text-sm text-gray-400">© {new Date().getFullYear()} All Rights Reserved</p>
-    </div>
+    <footer className="border-t border-stone-800 bg-stone-950 py-8 text-stone-300">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6">
+        <div className="text-center sm:text-left">
+          <h2 className="text-lg font-semibold text-stone-100">
+            የኢትዮጵያ ቀን መቁጠሪያ
+          </h2>
+          <p className="text-xs text-stone-400">
+            © {new Date().getFullYear()} All Rights Reserved
+          </p>
+        </div>
 
-    <div className="flex space-x-4 text-gray-400 text-xl">
-      <a href="https://github.com/ela123" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
-        <FaGithub />
-      </a>
-      <a href="https://www.linkedin.com/in/elias-worku-3982b521a/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
-        <FaLinkedin />
-      </a>
-      <a href="" className="hover:text-white transition">
-        <FaEnvelope />
-      </a>
-    </div>
-  </div>
-</footer>
-
-);
+        <div className="flex items-center gap-4 text-xl text-stone-400">
+          <a
+            href="https://github.com/ela123"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+            className="rounded-lg p-2 hover:bg-stone-800 hover:text-amber-300 transition"
+          >
+            <FaGithub />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/elias-worku-3982b521a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
+            className="rounded-lg p-2 hover:bg-stone-800 hover:text-amber-300 transition"
+          >
+            <FaLinkedin />
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
 };
 
-
-export default Footer
+export default Footer;

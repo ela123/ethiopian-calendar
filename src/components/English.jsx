@@ -4,15 +4,14 @@ import Header from './Header'
 
 function English() {
   return (
-    <div>
-            <Header />
+    <div className="flex min-h-screen flex-col bg-stone-950">
+      <Header />
 
-          <div className='justify-center flex p-10'>
-        
-        <div className='lex-col  justify-center flex flex-col  max-w-[950px] items-center bg-gray-200 p-5 rounded-[8px] border-1 border-yellow-300 border-solid'>
-                <h1 className='text-black text-[20px] font-bold'>Bahire Hasab - ባሕረ ሃሳብ - The Ethiopian Calendar</h1>
+      <main className="mx-auto flex w-full max-w-4xl flex-1 justify-center px-4 py-8 sm:px-6">
+        <div className="w-full rounded-2xl border border-amber-400/30 bg-stone-100 p-4 text-stone-900 shadow-xl sm:p-8">
+                <h1 className='text-black text-xl sm:text-2xl font-bold'>Bahire Hasab - ባሕረ ሃሳብ - The Ethiopian Calendar</h1>
                 <br></br>
-                <p  className='text-black text-[15px] font-auto'>
+                <div className='text-black text-sm sm:text-[15px] leading-relaxed'>
                 Ethiopia has its own ancient calendar based on the system called Bahire Hasab - ባሕረ ሃሳብ which means the Sea of Ideas. Bahire Hasab  also known as Abushakir is a chronological system used for calculating the times of festivals and the beginning and ending of the fasting days throughout the year.
 <br></br><br></br>
 The Ethiopian Calendar has much in common with the Coptic-Egyptian Calendar but not identical. The two calendars differ with regards to the time and observation of Saints' days. Pope Demetrios of the Church of Alexandria(seat of St. Mark) utilized Mitonic cycles. The calculations of Claudius Ptolemy and the Egyptian calendar were to establish the rules for calculating Easter on the day of a particular New Year.
@@ -56,13 +55,13 @@ The name of the Evangelist of the year is the remainder of Amete Alem divided by
 
 We divided it by 4 because we have 4 Evangelists. <br></br> 
 
-Example: In 2014 E.C.(Ethiopian Calendar) <br></br> 
+Example: In 2015 E.C.(Ethiopian Calendar) <br></br> 
 
  Recall from step 1 above: Amete Alem = 7515 <br></br> 
 
 (7515/4) = 1878 remaining 3
 
- The remaining 2 implies the name of the Evangelist which is Mark(Markos) <br></br> 
+ The remaining 3 implies the name of the Evangelist which is Luke (Lukas) <br></br> 
 
 Evangelist = Luke <br></br> 
 
@@ -200,7 +199,8 @@ Since the 1st. of Meskerem is Sunday, then the 21st of Meskerem is on Saturday w
  If Beale Metqi is on Saturday, the number of days between the next day of Beale Metqi and Nineveh is 128. So 128 divided by 30 gives a remainder of 8. This remainder of 8 is called Tewsak which always fall on Tuesday.<br></br>
 
 
- <table className="border border-gray-400 border-solid border-collapse w-full text-center">
+ <div className="my-4 overflow-x-auto">
+ <table className="border border-gray-400 border-solid border-collapse w-full text-center text-sm">
   <thead className="bg-gray-200">
     <tr>
       <th className="border border-gray-400 border-solid px-4 py-2">Day</th>
@@ -246,6 +246,7 @@ Since the 1st. of Meskerem is Sunday, then the 21st of Meskerem is on Saturday w
     </tr>
   </tbody>
 </table>
+</div>
 
 <br></br><b>6.3 Mebaja Hamer</b> is obtained by adding Beale Metqi and Tewsak of the day of Beale Metqi. If the result is greater than 30 as usual the remainder is taken.<br></br>
 <p className='text-center'>
@@ -297,7 +298,8 @@ Example:<br></br>
 For Debre Zeit, the number of days after Nineveh is 41, so 41 divided by 30 = 1 with 11 remanding. Therefore, the Tewsak of Debre Zeit is 11. 
 <br></br>
 
-<table className="border border-gray-400 border-solid border-collapse w-full text-center mt-8">
+<div className="my-4 overflow-x-auto">
+<table className="border border-gray-400 border-solid border-collapse w-full text-center mt-4 text-sm">
   <thead className="bg-gray-200">
     <tr>
       <th className="border border-gray-400 border-solid px-4 py-2">Fasting Dates and Holy Days</th>
@@ -347,6 +349,7 @@ For Debre Zeit, the number of days after Nineveh is 41, so 41 divided by 30 = 1 
     </tr>
   </tbody>
 </table>
+</div>
 
 
 <b>Note</b>: Nineveh doesn't have Tewsak, because it is the starting point of the calculations of the Fasting days and Holy days. However, to obtain Nineveh directly, take the Mebaja Hamer number as explained above.
@@ -428,53 +431,49 @@ For Debre Zeit, the number of days after Nineveh is 41, so 41 divided by 30 = 1 
 
 <p><strong>Note:</strong> The Weekly Wednesday and Friday fasts also called Tsome dihenet meaning Fast of Salvation.</p>
 
-<h3 class="text-center font-bold mt-5">Happy Ethiopian New Year!!</h3>
+<h3 className="text-center font-bold mt-5">Happy Ethiopian New Year!!</h3>
 
-<div class="text-center font-semibold mt-5">
+<div className="text-center font-semibold mt-5">
   Source: 
   <a 
     href="https://www.eotc-ma.com/about-our-church" 
     target="_blank" 
     rel="noopener noreferrer" 
-    class="text-blue-600 hover:text-blue-800 underline"
+    className="text-blue-600 hover:text-blue-800 underline"
   >
     Ethiopian Orthodox Church Medhane Alem Canada
   </a>
 </div>
 
 
-                </p>
+                </div>
 <br></br><br></br>
-<div class="text-center font-medium mt-3">
+<div className="text-center font-medium mt-3">
   በአማርኛ ለመማር እባክዎን እነዚህን ፋይሎች ያውርዱ፡፡
 </div>
 
-<div class="text-center font-medium mt-3">
-  በአማርኛ ለመማር እባክዎን እነዚህን ፋይሎች ያውርዱ፡፡
-</div>
-
-<div class="text-center mt-4">
+<div className="text-center mt-4">
   <a 
     href="/baherehasab.pdf" 
     download="baherehasab.pdf" 
-    class="text-blue-600 hover:text-blue-800 underline"
+    className="text-blue-600 hover:text-blue-800 underline"
   >
     Baherehasab (1MB)
   </a>
 </div>
 
-<div class="text-center mt-2">
+<div className="text-center mt-2">
   <a 
     href="/ባሕረ ሐሳብ - ጌታቸው ኃይሌ.pdf" 
     download="ባሕረ_ሐሳብ_ጌታቸው_ኃይሌ.pdf" 
-    class="text-blue-600 hover:text-blue-800 underline"
+    className="text-blue-600 hover:text-blue-800 underline"
   >
     ባሕረ ሐሳብ - ጌታቸው ኃይሌ (5.4MB)
   </a>
 </div>
       
     </div>
-    </div>
+    </main>
     <Footer/>
     </div>
   )
