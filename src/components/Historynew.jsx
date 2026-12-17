@@ -1,54 +1,74 @@
-import React from 'react'
 import { FaArrowRight } from "react-icons/fa";
-import { Link } from 'react-router-dom';
-import Amharic from './Amharic';
+import { Link } from "react-router-dom";
+
 function Historynew() {
   return (
-    <div>
-      <div className='justify-center flex p-10'>
-        
-        <div className='lex-col  justify-center flex flex-col  max-w-[950px] items-center bg-gray-200 p-5 rounded-[8px] border-1 border-yellow-300 border-solid'>
-               <br></br>
-               <div class="p-4 bg-white rounded shadow-md">
-    <h2 class="text-2xl text-gray-800 font-bold mb-2">ባሕረ-ሐሳብ</h2>
-    <p class="text-gray-700 mb-4">
-        ባሕረ ሐሳብ ማለት ቁጥር ያለው ዘመን ማለት ሲሆን ዓመታትን፣ ወራትን፣ ሳምንታትን፣ ዕለታትን፣ ደቂቃን እና ድቁቅ ሰዓታትን በየሥፍራቸው (በየመጠናቸው) የሚገልጽ፤ የሚተነትን፤ የሚለካ የቤተ ክርስቲያን የቍጥር ትምህርት ነው፡፡ በዚህም መሰረት ዓመታት፣ወራት፣ ሳምንታት፣ ዕለታትና ሰዓታት የሚለኩት በሰባቱ መስፈሪያና በሰባቱ አዕዋዳት ነው። ኢትዮጵያውያን የዘመን አቆጣጠራችን የበዓላትና የአጽዋማት አከባበራችን የሚመነጨው ከባሕረ ሐሳብ ነው።
-    </p>
+    <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:py-16">
+      <div className="rounded-2xl border border-amber-400/25 bg-stone-900/85 p-6 shadow-xl sm:p-10">
+        <div className="space-y-4 text-stone-200">
+          <h2 className="text-2xl font-bold text-amber-300 sm:text-3xl">
+            ባሕረ-ሐሳብ
+          </h2>
+          <p className="text-sm leading-relaxed text-stone-300 sm:text-base">
+            ባሕረ ሐሳብ ማለት ቁጥር ያለው ዘመን ማለት ሲሆን ዓመታትን፣ ወራትን፣ ሳምንታትን፣ ዕለታትን፣
+            ደቂቃን እና ድቁቅ ሰዓታትን በየሥፍራቸው (በየመጠናቸው) የሚገልጽ፤ የሚተነትን፤ የሚለካ የቤተ
+            ክርስቲያን የቍጥር ትምህርት ነው። በዚህም መሰረት ዓመታት፣ ወራት፣ ሳምንታት፣ ዕለታትና ሰዓታት
+            የሚለኩት በሰባቱ መስፈሪያና በሰባቱ አዕዋዳት ነው። ኢትዮጵያውያን የዘመን አቆጣጠራችን የበዓላትና
+            የአጽዋማት አከባበራችን የሚመነጨው ከባሕረ ሐሳብ ነው።
+          </p>
 
-    <h2 class="text-2xl text-gray-800 font-bold mb-2">አዕዋዳት</h2>
-    <p class="text-gray-700 mb-4">
-        አዕዋዳት የሚለው ዖደ ከሚለው ግስ የተገኘ ሲሆን ዞረ ማለት ነው። አዕዋዳት ደግሞ በብዙ እየዞረ የሚመጣ ማለት ነው። እነዚህም ሰባት ናቸው።
-    </p>
-    
-    <p class="text-gray-700 mb-4">
-        1.<strong> ዓውደ ዕለት</strong>፦ ከሰኞ እስከ እሑድ ያሉ ቀናት ሲሆኑ እነዚህ ቀናት በየሳምንቱ ተመላልሰው ወይም እየዞሩ የሚመጡ ናቸው። እነዚህ ሳምንታት እየተመላለሱ ወራትን ይፈጥራሉ።
-    </p>
+          <h3 className="pt-2 text-xl font-bold text-stone-100 sm:text-2xl">
+            አዕዋዳት
+          </h3>
+          <p className="text-sm leading-relaxed text-stone-300 sm:text-base">
+            አዕዋዳት የሚለው ዖደ ከሚለው ግስ የተገኘ ሲሆን ዞረ ማለት ነው። አዕዋዳት ደግሞ በብዙ እየዞረ
+            የሚመጣ ማለት ነው። እነዚህም ሰባት ናቸው።
+          </p>
 
-    <p class="text-gray-700 mb-4">
-        2. <strong>ዓውደ ወርኅ</strong>፦ አንድ ወር የሚባለው በፀሐይ ሙሉ ሰላሳ ቀን ሲሆን በጨረቃ አንድ ጊዜ /አንድ ወር/ ሃያ ዘጠኝ ቀን አንድ ጊዜ /በሌላኛው ወር/ ሰላሳ ቀን ይሆናል። ይህ በሰላሳ ቀን በየወሩ እየተመላለሰ ዓውደ ዓመትን ይሰራል።
-    </p>
+          <div className="grid grid-cols-1 gap-4 pt-2 md:grid-cols-2">
+            <div className="rounded-xl border border-stone-800 bg-stone-950/70 p-4">
+              <p className="text-sm leading-relaxed text-stone-300">
+                <strong className="text-amber-300">1. ዓውደ ዕለት፦</strong> ከሰኞ
+                እስከ እሑድ ያሉ ቀናት ሲሆኑ እነዚህ ቀናት በየሳምንቱ ተመላልሰው ወይም እየዞሩ የሚመጡ
+                ናቸው። እነዚህ ሳምንታት እየተመላለሱ ወራትን ይፈጥራሉ።
+              </p>
+            </div>
+            <div className="rounded-xl border border-stone-800 bg-stone-950/70 p-4">
+              <p className="text-sm leading-relaxed text-stone-300">
+                <strong className="text-amber-300">2. ዓውደ ወርኅ፦</strong> አንድ
+                ወር የሚባለው በፀሐይ ሙሉ ሰላሳ ቀን ሲሆን በጨረቃ አንድ ጊዜ ሃያ ዘጠኝ ቀን በሌላኛው
+                ወር ሰላሳ ቀን ይሆናል። ይህ በሰላሳ ቀን በየወሩ እየተመላለሰ ዓውደ ዓመትን ይሰራል።
+              </p>
+            </div>
+            <div className="rounded-xl border border-stone-800 bg-stone-950/70 p-4">
+              <p className="text-sm leading-relaxed text-stone-300">
+                <strong className="text-amber-300">4. ዓውደ አበቅቴ (ንዑስ ቀመር)፦</strong>{" "}
+                አስራ ዘጠኝ ሲሆን በየአስራ ዘጠኝ ዓመት ዞሮ የሚመጣ ነው። ፀሐይና ጨረቃ በአስራ ዘጠኝ ዓመት
+                አንድ ጊዜ በተፈጠሩበት መስኮት ይገናኛሉ፤ ይኽም ዓውደ አበቅቴ ይባላል።
+              </p>
+            </div>
+            <div className="rounded-xl border border-stone-800 bg-stone-950/70 p-4">
+              <p className="text-sm leading-relaxed text-stone-300">
+                <strong className="text-amber-300">5. ዓውደ ጸሐይ፦</strong> 28 ዓመት
+                ሲሆን በየሃያ ስምንት ዓመቱ ተመላልሶ የሚመጣ ነው። በየሃያ ስምንት ዓመቱ ዕለቱ ረቡዕ እና
+                ወንጌላዊው ቅዱስ ማቴዎስ ይገናኙበታል።
+              </p>
+            </div>
+          </div>
 
-<div   >
-    <p class="text-gray-700 mb-2">
-        4. <strong>ዓውደ አበቅቴ </strong>(ንዑስ ቀመር)፦ አስራ ዘጠኝ ሲሆን በየአስራ ዘጠኝ ዓመት ዞሮ የሚመጣ ነው። ምክንያቱም ፀሐይና ጨረቃ ተራክቦ የሚያደርጉበት ጊዜ ነው። ፀሐይና ጨረቃ ሁለቱም በዕለተ ረቡዕ በአንድ ኆኅት /መስኮት/ ውስጥ የተፈጠሩ ሲሆን ከዛን ጊዜ ጀምሮ ዑደት ያደርጋሉ። ከላይ እንዳየነው በየዓመቱ ፀሐይ ሙሉ 365 ቀናት ስትዞር ጨረቃ ግን 354 ቀናት ብቻ ትዞራለች በመካከላቸው ያለው ልዩነት 11 ቀን ሲሆን ይህ ጥንተ አበቅቴ ይባላል። ሁለቱ በየዓመቱ ተለያይተው ሲዞሩ ቆይተው በአስራ ዘጠኝ ዓመት አንድ ጊዜ በተፈጠሩበት ኆኅት /መስኮት/ ይገናኛሉ፤ ይኽም ዓውደ አበቅቴ ይባላል።
-    </p>
-
-    <p class="text-gray-700 mb-2">
-        5. <strong>ዓውደ ጸሐይ</strong>፦ 28 ዓመት ሲሆን በየሃያ ስምንት ዓመቱ ተመላልሶ /ዞሮ/ የሚመጣ ነው። ምክንያቱ ፀሐይ የተፈጠረችው በዕለተ ረቡዕ ነው። በየሃያ ስምንት ዓመቱ ዕለቱ እና ወንጌላዊው ይገናኙበታል። ዕለቱ ፀሐይ የተፈጠረችበት ቀን ረቡዕ፤ ወንጌላዊው ደግሞ የወንጌላውያን መጀመሪያ ቅዱስ ማቴዎስ የሚገናኙበት ነው። ሊቃውንቱ ረቡዕ ማቴዎስ ይሉታል።
-    </p>
-    <div className='flex flex-row justify-end text-[#0E008E] hover:text-black items-center gap-2'>
-                <Link to="/Amharic">Read More</Link>
-
-  <FaArrowRight />
-</div>
-</div>
-</div>
-        
-                
+          <div className="pt-4">
+            <Link
+              to="/Amharic"
+              className="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-5 py-2.5 text-sm font-semibold text-stone-950 hover:bg-amber-300 transition"
+            >
+              ሙሉውን በአማርኛ ያንብቡ
+              <FaArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
         </div>
+      </div>
     </div>
-    </div>
-  )
+  );
 }
 
-export default Historynew
+export default Historynew;

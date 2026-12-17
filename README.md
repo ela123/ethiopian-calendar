@@ -1,13 +1,13 @@
-<<<<<<< HEAD
-# ethiopian-calendar
-ethiopian calendar calculator
-=======
-# React + Vite
+# Ethiopian Calendar (ባሕረ ሐሳብ)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React + Vite web application for calculating Ethiopian Orthodox movable fasts and holidays (*Bahire Hasab*) for any Ethiopian year, alongside English and Amharic educational guides and downloadable reference PDFs.
 
-Currently, two official plugins are available:
+## Scripts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
->>>>>>> a1abe27 (Initial commit)
+```bash
+npm install
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run lint     # Run ESLint
+npm test         # Run Bahire Hasab unit tests
+```
